@@ -60,11 +60,13 @@ Al termine dell'avvio il server locale renderà disponibile il sito tramite brow
 
 # 4. Configurazione delle API
 
-L'applicazione utilizza i servizi REST forniti da The Movie Database (TMDB).
+## Premessa
+La protezione delle credenziali è fondamentale per evitare accessi non autorizzati ai servizi esterni utilizzati dall'applicazione. Se una API Key o un token vengono pubblicati all'interno di un repository pubblico, terzi potrebbero utilizzarli impropriamente. Per questo motivo le credenziali devono essere conservate in modo sicuro ed escluse dal controllo di versione tramite strumenti come il file `.gitignore`.
 
-Per consentire l'autenticazione alle API è necessario inserire un Bearer Token valido all'interno del file JavaScript che gestisce le richieste HTTP.
+## Autenticazione alle API TMDB
+L'autenticazione alle API TMDB è stata realizzata tramite Bearer Token inserito nell'header `Authorization` delle richieste HTTP. 
 
-La configurazione è presente all'inizio dei file JavaScript dedicati alle chiamate API.
+Sebbene TMDB consenta anche l'autenticazione tramite parametro `api_key` nella query string, nel presente progetto è stato utilizzato il metodo basato su Bearer Token, raccomandato dalla documentazione ufficiale TMDB.
 
 Esempio:
 
