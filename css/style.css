@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color:#141414;
+    min-height: 100vh;
+}
+
+.section-title {
+    color: white;
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 40px 20px 25px;
+    padding-bottom: 8px;
+    border-bottom: none;
+    text-shadow:
+        0 0 5px rgba(255,255,255,0.5),
+        0 0 10px rgba(255,255,255,0.3);
+    transition: all 0.3s ease;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 250px;
+    height: 3px;
+    background-color: #e50914;
+    margin: 10px auto 0;
+}
+
+.section-title:hover {
+    text-align: center;
+    text-shadow:
+        0 0 8px rgba(255,255,255,0.8),
+        0 0 15px rgba(255,255,255,0.5);
+}
+
+.movie{
+    width:300px;
+    padding:15px;
+    background:#181818;
+    color:white;
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+    transition:all 0.3s ease;
+    text-align:center;
+}
+
+.movie:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(229,9,20,0.5);
+}
+
+.movie h2{
+    color:white;
+    padding:10px 15px 5px;
+    font-size:18px;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #141414;
+    padding: 20px;
+    gap: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: black;
+    color: white;
+    width: 100%;
+    bottom: 0;
+}
+
+#logo{
+    width: 120px;
+    height: 120px;
+    display: flex;
+    padding: 10px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+     background-color: black;
+    width: 100%;
+    color: white;
+    text-align: center;
+}
+
+.logo{
+    width: 150px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-family: Arial;
+}
+
+#poster img {
+    width:100%;
+    height:380px;
+    object-fit:cover;
+    display:block;
+}
+
+
+.overview-btn{
+    width:85%;
+    margin:15px auto;
+    display:block;
+    background:#E50914;
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:12px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.overview-btn:hover{
+    background-color: #E50914;
+    transform: scale(1.05);
+}
+
+h2 {
+    font-size: 18px;
+    margin: 10px 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.profile-container{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+}
+
+.profile-card{
+    color:white;
+    background:#E50914;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.avatar{
+    color:white;
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid black;
+    box-shadow:0 4px 15px rgba(0,0,0,0.4);
+    object-position: center 25%;
+    margin-bottom:15px;
+}
+
+.avatar:hover{
+    transform:scale(1.05);
+}
+
+
+.profile-card h1{
+    color:white;
+    margin-bottom:10px;
+}
+
+.membership{
+    color:white;
+    font-weight:bold;
+}
+
+.stats-container{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.stat-box{
+    flex:1;
+    color:white;
+    background:#E50914;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+}
+
+.stat-box h2{
+    color:white;
+    margin-bottom:10px;
+}
+
+.favorites-section{
+    color:white;
+    background:#E50914;
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:30px;
+}
+
+.favorites-section h2{
+    color:white;
+    margin-bottom:20px;
+}
+
+.favorites-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+    gap:15px;
+}
+
+.favorites-grid img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.favorites-grid img:hover{
+    transform:scale(1.05);
+}
+
+.settings-section{
+    color:white;
+    background:#E50914;
+    border-radius:15px;
+    padding:25px;
+}
+
+.settings-section h2{
+    color:white;
+    margin-bottom:20px;
+}
+
+.settings-section button{
+    display:block;
+    width:100%;
+    margin-bottom:15px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background: black;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.settings-section button:hover{
+    color:white;
+    background: black;
+    transform:scale(1.05);
+}
+
+.logout-btn{
+    color: white !important;
+    background: black !important;
+}
+
+.logout-btn:hover{
+    color: white !important;
+    background: black !important;
+}
+
+.rating{
+    display:inline-block;
+    background:#E50914;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
